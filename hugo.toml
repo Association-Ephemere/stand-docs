@@ -2,7 +2,48 @@ baseURL = 'https://association-ephemere.github.io/stand-docs/'
 languageCode = 'en-us'
 title = 'Stand Docs'
 
+[params]
+    google_fonts = [["Inter", "300, 400, 600, 700"], ["Fira Code", "500, 700"]]
+    sans_serif_font = "Inter"
+    mono_font = "Fira Code"
+
+[params.docs]
+    title = "Stand Docs"
+    pathName = "docs"
+    themeColor = "blue"
+    darkMode = false
+    prism = true
+    breadcrumbs = true
+    backToTop = true
+    navDesc = true
+    navDescTrunc = 40
+    listDescTrunc = 100
+    toc = true
+    tocMobile = true
+    scrollSpy = true
+
+[params.footer]
+    copyright = "© Association Ephemere"
+
+[params.social]
+    github = "Association-Ephemere"
+
+[params.flexsearch]
+    enabled = true
+
 [module]
+    [[module.mounts]]
+        source = "content/docs"
+        target = "content"
+    [[module.mounts]]
+        source = "static"
+        target = "static"
+    [[module.mounts]]
+        source = "layouts"
+        target = "layouts"
+    [[module.mounts]]
+        source = "assets"
+        target = "assets"
     [[module.imports]]
         path = "github.com/colinwilson/lotusdocs"
         disable = false
