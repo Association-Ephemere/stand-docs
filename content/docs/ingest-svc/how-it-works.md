@@ -2,7 +2,7 @@
 weight: 3
 title: "How it works"
 description: "Internal processing pipeline, retry logic, graceful shutdown, and logging."
-icon: "manufacturing"
+icon: "engineering"
 date: "2026-04-13"
 lastmod: "2026-04-13"
 draft: false
